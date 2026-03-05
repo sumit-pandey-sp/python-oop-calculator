@@ -1,0 +1,38 @@
+class Calculator:
+    def __init__(self):
+        self.__a=0
+        self.__b=0
+    def set_numb(self,a,b):
+        self.__a=a
+        self.__b=b
+    def add(self):
+        return self.__a+self.__b
+    def sub(self):
+        return self.__a-self.__b
+    def mul(self):
+        return self.__a*self.__b
+    def div(self):
+        return self.__a/self.__b
+    
+c=Calculator()
+a=int(input("enter your fist number is:"))
+b=int(input("enter your second number is:"))
+c.set_numb(a,b)
+print("you choice 1 means add:")
+print("you choice 2 means sub:")
+print("you choice 3 means mul:")
+print("you choice 4 means div:")
+
+choice=int(input ("enter your number:"))
+if(choice==1):
+    print("addition of two numbers is=",c.add())
+elif(choice==2):
+    print("substraction of two numbers is=",c.sub())
+elif(choice==3):
+    print("multiplication of two numbers is=",c.mul())
+elif(choice==4):
+    print("division of two numbers is=",c.div())
+else:
+    print("individual wrong!")
+    
+
